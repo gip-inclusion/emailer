@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Rendu et envoi d'e-mails (campagnes La Plateforme de l'inclusion) via Brevo"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx[socks]>=0.28.1",
-    "markdown>=3.11.3",
+    "httpx[socks]>=0.29.0",
+    "markdown>=3.11.4",
     "jsonschema>=4.21",
 ]
 
